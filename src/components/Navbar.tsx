@@ -5,8 +5,8 @@ export default function Navbar() {
     return (
         <nav className="flex items-center justify-between px-8 py-4 mx-5 my-4 bg-white shadow-sm rounded-2xl">
             <div className="flex items-center gap-8">
-                <Link href="/" className="text-2xl font-bold text-indigo-950">
-                    Sourcely
+                <Link href="/">
+                    <img src="/images/logo.svg" alt="Keelvar" className="w-auto h-8" />
                 </Link>
 
                 {menus.map((menu) => (
@@ -35,7 +35,7 @@ export default function Navbar() {
                 <Link href="/login" className="font-medium text-indigo-950">
                     Log in
                 </Link>
-                <Link href="/request-a-demo" className="px-5 py-2 text-white bg-indigo-500 rounded-lg">
+                <Link href="/request-a-demo" className="px-5 py-2 text-white bg-[#5a4fc7] rounded-lg">
                     Request a demo
                 </Link>
             </div>
