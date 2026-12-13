@@ -8,6 +8,14 @@ export type Stat = {
     value: string
 }
 
+export type Product = {
+    title: string
+    description: string
+    image: string
+    href: string
+    dark: boolean
+}
+
 export type ChatMessage = {
     from: 'ai' | 'user'
     text: string
@@ -55,4 +63,29 @@ export const agents: string[] = [
     'Savings agent',
     'Contract agent',
     'Risk agent',
+]
+export const products: Product[] = [
+    {
+        title: 'Autonomous Sourcing',
+        description: 'Automate sourcing events end-to-end, from intake to award, for any spend type.',
+        image: '/images/products/autonomous-sourcing.png',
+        href: '/sourcing-automation',
+        dark: false,
+    },
+    {
+        title: 'Sourcing Optimizer',
+        description:
+            'Run complex RFx and e-auctions with scenario analysis across every variable that matters, all at once.',
+        image: '/images/products/sourcing-optimizer.png',
+        href: '/sourcing-optimization-software',
+        dark: true,
+    },
+    {
+        title: 'Rate Manager',
+        description:
+            'Centralize rates and automatically trigger sourcing events when rates expire or drift from benchmarks.',
+        image: '/images/products/rate-manager.png',
+        href: '/rate-manager',
+        dark: false,
+    },
 ]

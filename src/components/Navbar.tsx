@@ -3,7 +3,7 @@ import { menus } from '@/lib/menus'
 
 export default function Navbar() {
     return (
-        <nav className="flex items-center justify-between px-8 py-4 mx-5 my-4 bg-white shadow-sm rounded-2xl">
+       <nav className="sticky top-4 z-50 flex items-center justify-between px-8 py-4 mx-5 my-4 bg-white shadow-sm rounded-2xl">
             <div className="flex items-center gap-8">
                 <Link href="/">
                     <img src="/images/logo.svg" alt="Keelvar" className="w-auto h-8" />
