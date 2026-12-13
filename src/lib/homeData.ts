@@ -7,7 +7,18 @@ export type Stat = {
     label: string
     value: string
 }
+export type NumberStat = {
+    value: string
+    label: string
+    height: number
+}
 
+export type Benefit = {
+    id: string
+    title: string
+    description: string
+    tall: boolean
+}
 export type Product = {
     title: string
     description: string
@@ -87,5 +98,50 @@ export const products: Product[] = [
         image: '/images/products/rate-manager.png',
         href: '/rate-manager',
         dark: false,
+    },
+]
+
+export const numbers: NumberStat[] = [
+    { value: '6%', label: 'Incremental cost savings', height: 22 },
+    { value: '20%', label: 'Increase in supplier engagement', height: 38 },
+    { value: '60%', label: 'Increase in FTE efficiency', height: 56 },
+    { value: '70%', label: 'Decrease in manual workload', height: 72 },
+    { value: '200x', label: 'ROI in Year 1', height: 100 },
+]
+
+export const benefits: Benefit[] = [
+    {
+        id: 'cost-savings',
+        title: 'Cost savings that compound',
+        description:
+            'Optimization that factors in every variable, price, risk and sustainability, surfaces award decisions your team wouldn’t find manually. Customers see 3-25% incremental savings per event.',
+        tall: true,
+    },
+    {
+        id: 'expert-help',
+        title: 'Expert help from day one',
+        description:
+            'Through your first event and beyond. Our team knows procurement, not just the software.',
+        tall: false,
+    },
+    {
+        id: 'roi',
+        title: '100% ROI from day one',
+        description:
+            'Most customers see a full return on investment after their first sourcing event. Deployment takes days, not months, and your team doesn’t need technical training to get started.',
+        tall: false,
+    },
+    {
+        id: 'scale',
+        title: 'Sourcing at any scale, without adding headcount',
+        description:
+            'Automate high-volume, routine events end-to-end while your team focuses on the decisions that need human judgment. 85% of sourcing activity in Keelvar is now automated.',
+        tall: false,
+    },
+    {
+        id: 'simple',
+        title: 'Simple enough for anyone to use',
+        description: 'Powerful enough for the most complex events.',
+        tall: false,
     },
 ]
